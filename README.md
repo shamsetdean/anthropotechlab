@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/readme-banner.svg" alt="anthropotech /lab - Bâtir ce qui n'existe pas encore" width="100%" />
+</div>
+
 # anthropotech /lab
 
 > *Bâtir ce qui n'existe pas encore.*

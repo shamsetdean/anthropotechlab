@@ -22,7 +22,7 @@ Ce n'est pas un portfolio. C'est une conviction : bâtir ce qu'on rêve de voir 
 | N° | Projet | Statut | Description |
 |----|--------|--------|-------------|
 | 01 | [Hum{i}An](https://shamsetdean.github.io/humiAn/) | Actif | Magazine sur la pensée critique à l'ère de l'IA — 43+ articles |
-| 02 | [Codex](https://shamsetdean.github.io/codex/) | Stable | Bibliothèque du domaine public — 458 œuvres |
+| 02 | [Codex](https://shamsetdean.github.io/codex/) | Stable | Bibliothèque du domaine public — 426 œuvres |
 | 03 | [Fabulae](https://fabulae.vercel.app/) | Beta | Top 3 séries, sans compte — API TMDB · PWA |
 
 ### <picture><img src="https://api.iconify.design/lucide/wrench.svg?color=%232a4d77" width="16" height="16" alt=""></picture> B. Outils & Autonomie

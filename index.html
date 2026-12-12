@@ -416,6 +416,8 @@ html.splash-on,html.splash-on body{overflow:hidden}
 .dpanels{display:grid}
 .dpan{grid-area:1/1;opacity:0;transform:translateX(40px);transition:opacity .55s,transform .55s;pointer-events:none}
 .dpan.on{opacity:1;transform:none;pointer-events:auto}
+/* Liste centrée et limitée à la hauteur de l'écran : une longue liste (domaine A) défile dans son cadre */
+.dpan{align-self:center;max-height:calc(100vh - 130px);max-height:calc(100svh - 130px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--ink-5) transparent}
 .plist{list-style:none;border-top:1px solid var(--rule)}
 .prow{display:grid;grid-template-columns:3.2rem 1fr auto;gap:0 18px;align-items:baseline;padding:18px 0 18px;border-bottom:1px solid var(--rule)}
 .pn{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;color:var(--ink-4)}
@@ -443,6 +445,7 @@ html.splash-on,html.splash-on body{overflow:hidden}
   .pq{font-size:.86rem;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
   .pd{font-size:.72rem;margin-top:2px}
   .pa .arrow{opacity:1;transform:none;font-size:.75rem}
+  .dpan{max-height:calc(100vh - 240px);max-height:calc(100svh - 240px)}
 }
 
 /* 4. Les dossiers : pellicule horizontale */
@@ -565,7 +568,7 @@ footer .end-col a{text-decoration:underline;text-underline-offset:3px}
   .ml{opacity:1;transform:none}
   .dtexts{display:none}
   .dpanels{display:block}
-  .dpan{opacity:1;transform:none;pointer-events:auto;margin-bottom:34px}
+  .dpan{opacity:1;transform:none;pointer-events:auto;margin-bottom:34px;max-height:none;overflow:visible}
   .dpan::before{content:attr(data-name);display:block;font-family:var(--serif);font-size:1.6rem;color:var(--dc);margin-bottom:12px}
   .dgrid{grid-template-columns:1fr}
   .dots{display:none}
